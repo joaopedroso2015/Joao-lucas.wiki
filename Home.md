@@ -1,2 +1,1 @@
-![Carros](http://revista.pensecarros.com.br/rbs/image/14321575.jpg)Welcome to the Joao-lucas wiki!
-Esta é uma pagina de teste.
+`git fetch origin gh-pages``git checkout gh-pages`
